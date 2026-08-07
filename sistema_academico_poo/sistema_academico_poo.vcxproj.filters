@@ -15,60 +15,60 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Aluno.h">
+    <ClInclude Include="Aluno.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Departamento.h">
+    <ClInclude Include="Departamento.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Disciplina.h">
+    <ClInclude Include="Disciplina.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Estagiario.h">
+    <ClInclude Include="Estagiario.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Pessoa.h">
+    <ClInclude Include="Pessoa.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Principal.h">
+    <ClInclude Include="Principal.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Professor.h">
+    <ClInclude Include="Professor.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\stdafx.h">
+    <ClInclude Include="stdafx.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Downloads\sistema_academico_poo\Universidade.h">
+    <ClInclude Include="Universidade.h">
       <Filter>Arquivos de Cabeçalho</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Aluno.cpp">
+    <ClCompile Include="Aluno.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Departamento.cpp">
+    <ClCompile Include="Departamento.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Disciplina.cpp">
+    <ClCompile Include="Disciplina.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Estagiario.cpp">
+    <ClCompile Include="Estagiario.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\main.cpp">
+    <ClCompile Include="main.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Pessoa.cpp">
+    <ClCompile Include="Pessoa.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Principal.cpp">
+    <ClCompile Include="Principal.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Professor.cpp">
+    <ClCompile Include="Professor.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\sistema_academico_poo\Universidade.cpp">
+    <ClCompile Include="Universidade.cpp">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
   </ItemGroup>
