@@ -1,2 +1,9 @@
-.vs/ bin/ obj/ *.user
-.vs/ x64/ x86/ Debug/ Release/ *.vcxproj.user *.ilk *.pdb *.obj
+**/.vs/
+**/x64/
+**/x86/
+**/Debug/
+**/Release/
+*.vcxproj.user
+*.ilk
+*.pdb
+*.obj
