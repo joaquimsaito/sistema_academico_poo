@@ -1,9 +1,4 @@
 #pragma once
-
-// Precisa de string (via stdafx.h). No projeto original (Visual C++), a
-// precompiled header garantia que stdafx.h já estivesse visível aqui
-// independente da ordem de #include nos .cpp; no g++ isso não acontece,
-// então cada header inclui explicitamente o que usa.
 #include "stdafx.h"
 
 // Classe base da hierarquia de pessoas (Pessoa -> Aluno -> Estagiario,

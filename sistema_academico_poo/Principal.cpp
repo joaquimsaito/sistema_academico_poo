@@ -362,7 +362,6 @@ void Principal::executar() {
 }
 
 void Principal::cadDisciplina() {
-	// Esta função não tinha implementação nenhuma no projeto original.
 	string nomeDisc = lerLinha("Nome da disciplina: ");
 	string nomeArea = lerLinha("Área de conhecimento: ");
 	string nomeDepto = lerLinha("Departamento responsável: ");
